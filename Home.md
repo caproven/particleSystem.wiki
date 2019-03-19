@@ -3,6 +3,7 @@ Roadmap of features to implement and ways to expand functionality of the program
 # TODO
 * add Particle decay (lifespan)
 * change ParticleSystem flag functions to macros to eliminate function-call overhead
+* switch ParticleSystem to use linked list, not array (compare performance)
 
 # Implemenation Roadmap
 * Proper physics handling
