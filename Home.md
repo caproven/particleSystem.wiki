@@ -1,1 +1,14 @@
-Welcome to the particleSystem wiki!
+Roadmap of features to implement and ways to expand functionality of the program.
+
+# TODO
+* add Particle decay (lifespan)
+* change ParticleSystem flag functions to macros to eliminate function-call overhead
+
+# Implemenation Roadmap
+* Proper physics handling
+* Command line args
+    * gravitational force
+    * drag / air resistance
+* Debug output/logging
+* Attempt 3D if I can figure out camera
+
