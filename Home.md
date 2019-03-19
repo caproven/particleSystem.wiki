@@ -9,6 +9,7 @@ Roadmap of features to implement and ways to expand functionality of the program
 * Command line args
     * gravitational force
     * drag / air resistance
+    * window dimensions
 * Debug output/logging
 * Attempt 3D if I can figure out camera
 
